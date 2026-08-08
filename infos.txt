@@ -1,0 +1,17 @@
+Preciso conseguir criar uma task, salvar e exibir, apenas.
+
+- Tudo via cmd
+- Salvo em algum lugar que persista
+- Exibo também no cmd
+
+Comandos e flags (opções)
+"ferramenta + ação + alvo"
+
+0.0.1
+- Preciso receber um titulo no cmd
+- Salvo em txt
+- Exibo
+
+Aqui eu preciso dos conceitos:
+- Leitura de argumentos via cmd
+- Manipulação de arquivos
